@@ -26,3 +26,7 @@ Python Converter provides an elegant graphical interface for the Python Converte
 - 🚀 **Threaded Processing** — Non-blocking UI during compilation
 
 ---
+
+## Download now [here](https://github.com/MrSmoqDev/Python-Converter/releases)
+
+---
